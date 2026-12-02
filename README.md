@@ -17,8 +17,31 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 cars
 
 # PROGRAM
+
+admin.py
+
+from django.contrib import admin
+from .models import Employee,EmployeeAdmin
+admin.site.register(Employee,EmployeeAdmin)
+
+models.py
+
+from django.db import models
+from django.contrib import admin
+class Employee (models.Model):
+    eid=models.CharField(max_length=20,help_text="Employee ID")
+    name=models.CharField(max_length=100)
+    salary=models.IntegerField()
+    age=models.IntegerField()
+    email=models.EmailField()
+
+class EmployeeAdmin(admin.ModelAdmin):
+    list_display=('eid','name','salary','age','email')
+
 # OUTPUT
-Include the screenshot of your admin page.
+
+<img width="987" height="524" alt="Screenshot 2026-12-02 195903" src="https://github.com/user-attachments/assets/d57ba836-b7b3-4d85-8603-7a6908692733" />
+
 
 # RESULT
 Thus the program for creating a database using ORM hass been executed successfully
