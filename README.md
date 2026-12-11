@@ -39,8 +39,9 @@ class EmployeeAdmin(admin.ModelAdmin):
     list_display=('eid','name','salary','age','email')
 
 # OUTPUT
+<img width="1600" height="515" alt="SS1" src="https://github.com/user-attachments/assets/9ae84548-ad36-4899-bcf4-47e91097a0c4" />
 
-<img width="987" height="524" alt="Screenshot 2026-12-02 195903" src="https://github.com/user-attachments/assets/d57ba836-b7b3-4d85-8603-7a6908692733" />
+<img width="1599" height="736" alt="SS 2" src="https://github.com/user-attachments/assets/6e5d2f66-493a-4d5c-84db-449d1513b46f" />
 
 
 # RESULT
